@@ -1,0 +1,1439 @@
+[
+  {
+    "id": "flu",
+    "symptoms": [
+      "Sudden high fever (100°F - 104°F) with chills",
+      "Severe generalized body aches and myalgia",
+      "Profound fatigue and weakness lasting 1-2 weeks",
+      "Dry persistent cough and sore throat",
+      "Runny or congested nose and headache"
+    ],
+    "prevention": [
+      "Annual Influenza Vaccine (Flu Shot) prior to peak flu season",
+      "Frequent hand washing with soap for at least 20 seconds",
+      "Avoiding close contact with symptomatic individuals",
+      "Covering coughs and sneezes with elbow or tissue"
+    ],
+    "title": "Flu (Influenza)",
+    "category": "Infectious & Parasitic",
+    "icon": "pulmonology",
+    "summary": "Acute viral respiratory infection caused by influenza viruses A and B attacking the upper and lower respiratory tract.",
+    "aliases": [
+      "flu influenza",
+      "flu"
+    ],
+    "medication": "Antivirals: Oseltamivir, Baloxavir Marboxil (Xofluza single dose) Antipyretics: Paracetamol, Ibuprofen Supportive Cure: Aggressive oral hydration (ORS, warm broths), room humidification, and bed rest",
+    "warning": "Difficulty breathing, chest pressure, persistent dizziness, confusion, or bluish lips."
+  },
+  {
+    "id": "covid-19",
+    "symptoms": [
+      "Fever, chills, and persistent dry cough",
+      "Shortness of breath or difficulty breathing (dyspnea)",
+      "Loss of taste (ageusia) or smell (anosmia)",
+      "Severe fatigue, muscle or body aches, and sore throat",
+      "Nasal congestion, headache, nausea, or diarrhea"
+    ],
+    "prevention": [
+      "COVID-19 primary vaccination series and booster doses (mRNA / Viral Vector)",
+      "Wearing well-fitted high-filtration masks (N95/KN95) in crowded indoor spaces",
+      "Ensuring proper ventilation and cross-air flow in closed rooms",
+      "Physical distancing and practicing strict hand hygiene"
+    ],
+    "title": "COVID-19",
+    "category": "Infectious & Parasitic",
+    "icon": "coronavirus",
+    "summary": "Contagious respiratory syndrome caused by the SARS-CoV-2 coronavirus causing mild to severe multi-organ dysfunction.",
+    "aliases": [
+      "covid 19",
+      "covid",
+      "coronavirus"
+    ],
+    "medication": "Antivirals: Paxlovid, Remdesivir for hospitalized patients, Molnupiravir Anti-inflammatory: Dexamethasone in patients requiring supplemental oxygen Symptomatic: Paracetamol for fever, saline nasal sprays, prone positioning to improve oxygenation",
+    "warning": "SpO2 < 94%, persistent pain or pressure in chest, new confusion, or cyanosis."
+  },
+  {
+    "id": "malaria",
+    "symptoms": [
+      "Cyclic high fever with paroxysms every 48-72 hours",
+      "Severe shaking chills and rigors",
+      "Profuse drenching sweating following fever drop",
+      "Intense headache, nausea, vomiting, and muscle pain",
+      "Profound fatigue, anemia, and splenomegaly"
+    ],
+    "prevention": [
+      "Mosquito repellents containing DEET (20-30%) or Picaridin",
+      "Insecticide-treated bed nets (ITNs / LLINs) during sleeping",
+      "Elimination of standing water and mosquito breeding habitats",
+      "Malaria vaccines (RTS,S or R21) in designated high-risk pediatric zones",
+      "Chemoprophylaxis for travelers (Atovaquone-Proguanil, Doxycycline)"
+    ],
+    "title": "Malaria",
+    "category": "Infectious & Parasitic",
+    "icon": "pest_control",
+    "summary": "Life-threatening protozoan infection caused by Plasmodium parasites (P. falciparum, P. vivax) transmitted via female Anopheles mosquitoes.",
+    "aliases": [
+      "malaria"
+    ],
+    "medication": "P. falciparum: Artemisinin-based Combination Therapy (ACT / Artemether-Lumefantrine / Artesunate-Sulfadoxine) P. vivax: Chloroquine followed by Primaquine Severe Malaria: Artesunate",
+    "warning": "Altered sensorium (cerebral malaria), jaundice, oliguria, severe anemia, black-colored urine."
+  },
+  {
+    "id": "tuberculosis",
+    "symptoms": [
+      "Persistent cough lasting > 3 weeks (often with sputum or hemoptysis/blood)",
+      "Unexplained significant weight loss and anorexia",
+      "Drenching night sweats and low-grade evening fever",
+      "Pleuritic chest pain and shortness of breath",
+      "Chronic fatigue and malaise"
+    ],
+    "prevention": [
+      "BCG Vaccine at birth for infants in endemic regions",
+      "Wearing N95 particulate respirators around active infectious patients",
+      "Ensuring maximum natural ventilation and sunlight in living spaces",
+      "Latent TB infection screening and prophylactic Isoniazid preventive therapy (IPT)"
+    ],
+    "title": "Tuberculosis (TB)",
+    "category": "Infectious & Parasitic",
+    "icon": "air",
+    "summary": "Chronic bacterial infection caused by Mycobacterium tuberculosis, primarily attacking pulmonary lung parenchyma and extrapulmonary organs.",
+    "aliases": [
+      "tuberculosis tb",
+      "tuberculosis",
+      "tb"
+    ],
+    "medication": "First-line -Drug Intensive Phase: Isoniazid (H), Rifampicin (R), Pyrazinamide (Z), Ethambutol (E) (FDC weight-banded daily) Continuation Phase: Isoniazid, Rifampicin, Ethambutol (HRE) Adjuvant: Pyridoxine to prevent INH-induced peripheral neuropathy",
+    "warning": "Massive hemoptysis (>200ml blood in sputum), sudden severe respiratory failure, jaundice."
+  },
+  {
+    "id": "cholera",
+    "symptoms": [
+      "Profuse, painless watery diarrhea (\"rice-water stools\")",
+      "Rapid, life-threatening dehydration and hypovolemic shock",
+      "Severe painful muscle cramps in legs and abdomen (electrolyte depletion)",
+      "Persistent vomiting, extreme thirst, and sunken eyes",
+      "Dry mucous membranes, loss of skin turgor (washerwoman skin)"
+    ],
+    "prevention": [
+      "Consuming only boiled, filtered, or chlorinated drinking water",
+      "Safe sanitary disposal of sewage and avoiding open defecation",
+      "Strict hand hygiene with soap before eating and food preparation",
+      "Oral Cholera Vaccines (Dukoral, Shanchol, Euvichol-Plus) in endemic/outbreak settings"
+    ],
+    "title": "Cholera",
+    "category": "Infectious & Parasitic",
+    "icon": "water_drop",
+    "summary": "Acute secretor diarrheal disease caused by ingestion of food or water contaminated with Vibrio cholerae (serogroups O1/O139).",
+    "aliases": [
+      "cholera"
+    ],
+    "medication": "Immediate Rehydration: Oral Rehydration Salts (ORS) solution continuously for mild/moderate dehydration Severe Dehydration: Rapid Infusion of Ringer’s Lactate Antibiotics (shortens illness duration): Single-dose Doxycycline or Azithromycin Zinc Supplementation: daily for in children under",
+    "warning": "Anuria (no urine output >6 hours), weak or absent radial pulse, lethargy, stupor, or coma."
+  },
+  {
+    "id": "typhoid",
+    "symptoms": [
+      "Sustained high fever rising in a classic \"step-ladder\" pattern (up to 104°F)",
+      "Severe headache, generalized malaise, and weakness",
+      "Abdominal pain, distension, hepatosplenomegaly",
+      "Faint \"rose spots\" maculopapular rash on chest and abdomen",
+      "Constipation in early stage followed by \"pea-soup\" diarrhea"
+    ],
+    "prevention": [
+      "Typhoid Conjugate Vaccine (TCV / Typbar-TCV) or oral Ty21a vaccine",
+      "Drinking strictly safe bottled, boiled, or chlorinated water",
+      "Avoiding raw, unpeeled street vegetables, fruits, and unpasteurized juices",
+      "Rigorous hand washing with soap before handling food"
+    ],
+    "title": "Typhoid Fever",
+    "category": "Infectious & Parasitic",
+    "icon": "thermostat",
+    "summary": "Systemic enteric bacterial infection caused by Salmonella enterica serovar Typhi transmitted via contaminated food and water.",
+    "aliases": [
+      "typhoid fever",
+      "typhoid"
+    ],
+    "medication": "Antibiotics: Ceftriaxone or Oral Azithromycin or Ciprofloxacin (if susceptible) Hydration & Nutrition: High-calorie, easily digestible soft bland diet and electrolyte fluids Antipyretics: Paracetamol for fever management",
+    "warning": "Sudden severe abdominal pain with rigidity (intestinal perforation), GI bleeding, or delirium."
+  },
+  {
+    "id": "ebola",
+    "symptoms": [
+      "Sudden onset of fever, intense weakness, and severe muscle pain",
+      "Sore throat, headache, and conjunctival injection",
+      "Vomiting, diarrhea, and widespread maculopapular rash",
+      "Impaired kidney and liver function",
+      "Internal and external hemorrhaging (bleeding gums, bloody stool, hematemesis)"
+    ],
+    "prevention": [
+      "Ebola Vaccine (Ervebo / rVSV-ZEBOV) for high-risk contacts and healthcare workers",
+      "Strict barrier nursing with full PPE (impermeable suits, face shields, double gloves)",
+      "Safe and dignified burial protocols for deceased victims without direct contact",
+      "Avoiding handling or consumption of wild bushmeat and bats"
+    ],
+    "title": "Ebola Virus Disease (EVD)",
+    "category": "Infectious & Parasitic",
+    "icon": "biotech",
+    "summary": "Severe, often fatal hemorrhagic viral disease caused by Filoviruses, characterized by multi-organ failure and internal/external bleeding.",
+    "aliases": [
+      "ebola virus disease evd",
+      "ebola"
+    ],
+    "medication": "Specific Monoclonal Antibodies: Inmazeb (mixture of atoltivimab, maftivimab, odesivimab) or Ebanga (ansuvimab-zykw) Aggressive Supportive Therapy: Intensive fluid replacement, electrolyte stabilization, renal dialysis Blood and plasma transfusions, mechanical ventilation, and hemodynamic support",
+    "warning": "Active uncontrolled hemorrhage, profound shock, anuria, or encephalopathy."
+  },
+  {
+    "id": "mpox",
+    "symptoms": [
+      "Characteristic blistering rash evolving from macules to papules, vesicles, pustules, and crusts",
+      "Marked lymphadenopathy (swollen lymph nodes in neck, groin, axilla)",
+      "Fever, chills, headache, and severe exhaustion",
+      "Muscle aches and backache",
+      "Painful lesions on palms, soles, face, oral mucosa, and genital regions"
+    ],
+    "prevention": [
+      "Mpox / Smallpox Vaccines (JYNNEOS / Modified Vaccinia Ankara, LC16m8)",
+      "Avoiding close skin-to-skin or sexual contact with individuals who have a rash",
+      "Sanitizing contaminated clothing, towels, bedding, and utensils",
+      "Healthcare workers wearing standard PPE with N95 masks during clinical evaluations"
+    ],
+    "title": "Mpox (Monkeypox)",
+    "category": "Infectious & Parasitic",
+    "icon": "vaccines",
+    "summary": "Zoonotic Orthopoxvirus infection resulting in characteristic vesicular-pustular cutaneous lesions and prominent lymphadenopathy.",
+    "aliases": [
+      "mpox monkeypox",
+      "mpox"
+    ],
+    "medication": "Antiviral Therapy: Tecovirimat for severe disease or immunocompromised individuals Topical Care: Calamine lotion, warm sitz baths, chlorhexidine washes to prevent secondary bacterial superinfections Analgesics: Paracetamol or NSAIDs for systemic pain and painful mucosal lesions",
+    "warning": "Lesions near or in the eye (corneal ulceration risk), respiratory distress, or secondary sepsis."
+  },
+  {
+    "id": "rabies",
+    "symptoms": [
+      "Fever, headache, and tingling/paresthesia at the bite site",
+      "Excessive hypersalivation and painful involuntary pharyngeal muscle spasms",
+      "Hydrophobia (intense fear of water triggered by swallowing spasms)",
+      "Aerophobia (fear of drafts of air), extreme agitation, confusion",
+      "Paralysis progressing to coma and terminal respiratory arrest"
+    ],
+    "prevention": [
+      "Mass vaccination of domestic dogs and cats",
+      "Avoiding contact with stray, aggressive, or wild animals",
+      "Immediate wound toilet: Washing bite wounds vigorously with soap and running water for 15 minutes",
+      "Immediate Post-Exposure Prophylaxis (PEP) before clinical onset"
+    ],
+    "title": "Rabies",
+    "category": "Infectious & Parasitic",
+    "icon": "pets",
+    "summary": "Acute fatal viral encephalomyelitis caused by Lyssavirus transmitted through saliva of infected mammals (dogs, bats, monkeys).",
+    "aliases": [
+      "rabies"
+    ],
+    "medication": "POST-EXPOSURE PROTOCOL: Anti-Rabies Vaccine (ARV): Intramuscular/Intradermal series on Rabies Immune Globulin: Infiltrated into and around the wound margins on Once clinical encephalitic symptoms manifest, the disease is nearly % fatal (Milwauke protocol / palliative sedation)",
+    "warning": "Any category III animal bite (broken skin, blood, or mucosal contact) requires emergency PEP."
+  },
+  {
+    "id": "tetanus",
+    "symptoms": [
+      "Trismus (jaw stiffness / \"lockjaw\" - inability to open mouth)",
+      "Risus sardonicus (characteristic persistent sardonic facial grimace)",
+      "Painful generalized muscle spasms and opisthotonos (arched back)",
+      "Dysphagia (difficulty swallowing) and laryngospasm",
+      "Autonomic nervous system instability (labile BP, tachycardia, sweating)"
+    ],
+    "prevention": [
+      "Universal primary immunization with DTaP / Pentavalent vaccine in childhood",
+      "Tetanus toxoid / Td / Tdap booster shot every 10 years and during pregnancy",
+      "Prompt, meticulous surgical wound debridement and cleaning of dirty/puncture wounds",
+      "Tetanus toxoid booster + TIG for tetanus-prone contaminated wounds"
+    ],
+    "title": "Tetanus (Lockjaw)",
+    "category": "Infectious & Parasitic",
+    "icon": "lock",
+    "summary": "Acute neurotoxin-mediated disease caused by Clostridium tetani spores contaminating deep wounds and producing tetanospasmin.",
+    "aliases": [
+      "tetanus lockjaw",
+      "tetanus"
+    ],
+    "medication": "Neutralization of Unbound Toxin: Human Tetanus Immune Globulin Antibiotic Eradication: Metronidazole or Penicillin Spasm Control: Benzodiazepines (Diazepam / Midazolam infusions), Magnesium sulfate Airway Protection: Early tracheostomy or mechanical ventilation in severe spasms",
+    "warning": "Laryngospasm, asphyxiation, severe autonomic storm, or respiratory muscle exhaustion."
+  },
+  {
+    "id": "hiv",
+    "symptoms": [
+      "Acute retroviral syndrome: fever, lymphadenopathy, pharyngitis, maculopapular rash",
+      "Prolonged asymptomatic clinical latency stage (years)",
+      "Advanced AIDS: profound weight loss (\"wasting syndrome\")",
+      "Chronic diarrhea, recurrent oral candidiasis (thrush), hairy leukoplakia",
+      "Severe opportunistic infections (Pneumocystis pneumonia, Cryptococcal meningitis, Tuberculosis)"
+    ],
+    "prevention": [
+      "Pre-Exposure Prophylaxis (PrEP / Tenofovir + Emtricitabine) for high-risk individuals",
+      "Post-Exposure Prophylaxis (PEP) within 72 hours of high-risk exposure for 28 days",
+      "Consistent and correct use of latex barrier methods (condoms)",
+      "Universal harm reduction needle-syringe exchange programs",
+      "Prevention of Mother-to-Child Transmission (PMTCT) with maternal ART"
+    ],
+    "title": "HIV/AIDS",
+    "category": "Infectious & Parasitic",
+    "icon": "shield_moon",
+    "summary": "Retroviral infection caused by Human Immunodeficiency Virus destroying CD4+ T-lymphocytes leading to acquired immunodeficiency syndrome.",
+    "aliases": [
+      "hiv aids",
+      "hiv"
+    ],
+    "medication": "Antiretroviral therapy is used to suppress HIV and prevent complications; a specialist selects the regimen and monitors viral load and CD4 counts.",
+    "warning": "High fever with severe headache and neck stiffness, severe hypoxemia, or altered mental status."
+  },
+  {
+    "id": "dengue",
+    "symptoms": [
+      "Sudden onset of high biphasic fever (up to 104°F)",
+      "Severe retro-orbital (behind eye) pain and frontal headache",
+      "Severe \"breakbone\" arthralgia (joint pain) and myalgia (muscle pain)",
+      "Maculopapular or petechial rash appearing 3-5 days into illness",
+      "Nausea, vomiting, mild mucosal bleeding (epistaxis, bleeding gums)",
+      "WARNING SIGNS OF SEVERE DENGUE: Persistent vomiting, severe abdominal pain, fluid accumulation (ascites, pleural effusion), lethargy, rapid drop in platelets with rising hematocrit"
+    ],
+    "prevention": [
+      "Weekly \"Dry Day\" campaign: Emptying and scrubbing domestic water coolers, flower pots, drums, and tyres",
+      "Application of larvicides (Temephos 1% EC) in stagnant water collections",
+      "Use of DEET mosquito repellents, full-sleeved clothing, and window screens",
+      "Dengue vaccines (Qdenga) in approved endemic regions"
+    ],
+    "title": "Dengue Fever",
+    "category": "Infectious & Parasitic",
+    "icon": "bug_report",
+    "summary": "Mosquito-borne Flavivirus infection transmitted by Aedes aegypti causing breakbone fever and potential plasma leakage shock syndrome.",
+    "aliases": [
+      "dengue fever",
+      "dengue"
+    ],
+    "medication": "Fluid Replacement Therapy (Cornerstone of cure): Isotonic crystalloids dynamically adjusted based on hematocrit and urine output Antipyretic: PARACETAMOL ONLY Oral Rehydration Solution (ORS), coconut water, and clear fluids during non-critical phase Platelet Transfusion: Indicated ONLY if platelets. / WITH active clinical bleeding",
+    "warning": "Cold clammy skin, narrow pulse pressure (<20 mmHg), systolic BP < 90 mmHg, refractory vomiting, or bleeding."
+  },
+  {
+    "id": "polio",
+    "symptoms": [
+      "Initial mild symptoms: fever, fatigue, headache, vomiting, neck stiffness",
+      "Severe paralytic form: Rapid onset of asymmetric Acute Flaccid Paralysis (AFP)",
+      "Floppy limbs with lost deep tendon reflexes",
+      "Severe muscle aches and spasms",
+      "Bulbar polio: Paralysis of diaphragm and intercostal muscles leading to respiratory arrest"
+    ],
+    "prevention": [
+      "Universal Childhood Immunization:",
+      "1. Oral Poliovirus Vaccine (bOPV drops) given at birth, 6, 10, and 14 weeks",
+      "2. Inactivated Poliovirus Vaccine (fractional IPV / fIPV) injections",
+      "Safe water, environmental sanitation, and strict fecal-oral hygiene"
+    ],
+    "title": "Polio (Poliomyelitis)",
+    "category": "Infectious & Parasitic",
+    "icon": "accessible",
+    "summary": "Highly infectious enteroviral disease invading the central nervous system and causing irreversible acute flaccid paralysis (AFP).",
+    "aliases": [
+      "polio poliomyelitis",
+      "polio"
+    ],
+    "medication": "No curative antiviral drug exists; cure relies on intensive supportive rehabilitation: Physical Therapy and Active Physiotherapy to preserve muscle tone and joint mobility Orthopedic braces, corrective footwear, and mobility assistive devices Mechanical Ventilation (iron lung / modern ICU ventilators) for bulbar respiratory paralysis",
+    "warning": "Sudden limb weakness or paralysis in a child, difficulty swallowing, or respiratory failure."
+  },
+  {
+    "id": "hypertension",
+    "symptoms": [
+      "Often entirely asymptomatic (\"The Silent Killer\")",
+      "Occipital morning headaches and dizziness in severe elevations",
+      "Shortness of breath and chest discomfort during exertion",
+      "Nosebleeds (epistaxis), blurred vision, or visual halos",
+      "Tinnitus (buzzing or ringing in ears)"
+    ],
+    "prevention": [
+      "Dietary Approaches to Stop Hypertension (DASH Diet): High fruits, vegetables, low saturated fats",
+      "Dietary sodium restriction (salt < 2 grams or < 1 level teaspoon per day)",
+      "Regular aerobic exercise (at least 150 minutes of moderate cardio per week)",
+      "Weight optimization (maintaining BMI 18.5 - 24.9 kg/m2)",
+      "Complete cessation of tobacco and limiting alcohol consumption"
+    ],
+    "title": "Hypertension (High Blood Pressure)",
+    "category": "Cardiovascular & Blood",
+    "icon": "vital_signs",
+    "summary": "Chronic cardiovascular condition where blood exerts persistently elevated hydraulic force against arterial walls (BP >= 140/90 mmHg).",
+    "aliases": [
+      "hypertension high blood pressure",
+      "hypertension",
+      "high bp",
+      "high blood pressure"
+    ],
+    "medication": "First-Line Antihypertensives (Single or Combination Therapy): ACE Inhibitors or ARBs Calcium Channel Blockers Thiazide Diuretics",
+    "warning": "Hypertensive Crisis (BP > 180/120 mmHg) with chest pain, shortness of breath, neurological deficit, or severe headache."
+  },
+  {
+    "id": "cad",
+    "symptoms": [
+      "Angina pectoris: substernal chest pressure, squeezing, or heaviness",
+      "Pain radiating to left shoulder, arm, neck, jaw, or epigastrium during physical exertion or stress",
+      "Dyspnea (shortness of breath) upon mild exertion",
+      "Unexplained extreme fatigue and diaphoresis (cold sweating)",
+      "Palpitations and lightheadedness"
+    ],
+    "prevention": [
+      "Mediterranean / Heart-healthy diet low in saturated and trans fats",
+      "Strict management of LDL cholesterol, blood sugar (diabetes), and blood pressure",
+      "Daily 30-45 minutes brisk walking or cardiovascular training",
+      "Smoking cessation (eliminates endothelial vascular damage)",
+      "Stress reduction through mindfulness or yoga"
+    ],
+    "title": "Coronary Artery Disease (CAD)",
+    "category": "Cardiovascular & Blood",
+    "icon": "cardiology",
+    "summary": "Atherosclerotic narrowing or occlusion of the coronary arteries supplying oxygenated blood to the myocardium.",
+    "aliases": [
+      "coronary artery disease cad",
+      "cad"
+    ],
+    "medication": "Lipid-Lowering Therapy: High-intensity Statins Antiplatelet Agents: Aspirin and/or Clopidogrel Anti-Anginals: Beta-blockers (Metoprolol, Bisoprolol), Calcium channel blockers, Nitroglycerin sublingual spray Revascularization: Percutaneous Coronary Intervention (PCI / Stenting) or Coronary Artery Bypass Graft (CABG)",
+    "warning": "Chest pain lasting >10-15 minutes, unresponsive to rest or nitroglycerin, with sweating and nausea."
+  },
+  {
+    "id": "heart-attack",
+    "symptoms": [
+      "Crushing, squeezing central chest pain or pressure feeling like an \"elephant on the chest\"",
+      "Pain radiating down left arm, into back, neck, jaw, or upper stomach",
+      "Sudden shortness of breath (dyspnea) and gasping for air",
+      "Profuse cold sweats (diaphoresis) and clammy skin",
+      "Severe nausea, vomiting, dizziness, lightheadedness, and impending sense of doom",
+      "Atypical presentation in women/diabetics: sudden unexplained fatigue, indigestion, back pain without severe chest pain"
+    ],
+    "prevention": [
+      "Secondary and primary prevention of coronary atherosclerosis",
+      "Strict control of hypertension, dyslipidemia, diabetes mellitus, and obesity",
+      "Complete avoidance of tobacco in all forms",
+      "Adherence to prescribed cardioprotective medications"
+    ],
+    "title": "Heart Attack (Myocardial Infarction)",
+    "category": "Cardiovascular & Blood",
+    "icon": "ecg_heart",
+    "summary": "Acute necrosis of myocardial tissue resulting from sudden thrombotic occlusion of a coronary artery (STEMI / NSTEMI).",
+    "aliases": [
+      "heart attack myocardial infarction",
+      "heart attack"
+    ],
+    "medication": "EMERGENCY IMMEDIATE FIRST-AID (Call Ambulance / immediately): Antiplatelet Loading Dose: Chew non-enteric Aspirin + Clopidogrel / Ticagrelor immediately Sublingual Nitroglycerin if systolic BP Definitive Hospital Revascularization: Primary Percutaneous Coronary Intervention (PCI Angioplasty / Stenting) within door-to-balloon time",
+    "warning": "Every minute matters; immediate emergency hospital transport required."
+  },
+  {
+    "id": "stroke",
+    "symptoms": [
+      "BE-FAST SYMPTOMS:",
+      "B - Balance: Sudden loss of balance or coordination",
+      "E - Eyes: Sudden loss of vision or double vision in one/both eyes",
+      "F - Face Drooping: One side of face is numb or droops when smiling",
+      "A - Arm Weakness: Weakness or numbness in one arm/leg (cannot hold both arms up)",
+      "S - Speech Difficulty: Slurred speech, unable to speak, or difficulty comprehending speech",
+      "T - Time to Call Emergency: Note exact time symptoms began",
+      "Sudden excruciating explosive \"thunderclap\" headache (hemorrhagic)"
+    ],
+    "prevention": [
+      "Strict control of hypertension (single greatest risk factor for stroke)",
+      "Screening and anticoagulation for Atrial Fibrillation (AFib)",
+      "Cholesterol reduction with statins and carotid artery screening",
+      "Smoking cessation and limiting alcohol intake",
+      "Regular physical exercise and low-salt diet"
+    ],
+    "title": "Stroke (Cerebrovascular Accident)",
+    "category": "Cardiovascular & Blood",
+    "icon": "neurology",
+    "summary": "Sudden neurological deficit caused by cerebrovascular ischemia (85% ischemic stroke) or cerebral hemorrhage (15% hemorrhagic stroke).",
+    "aliases": [
+      "stroke cerebrovascular accident",
+      "stroke"
+    ],
+    "medication": "ACUTE ISCHEMIC STROKE: Thrombolytic Clot-Buster: Alteplase or Tenecteplase administered within of symptom onset Endovascular Mechanical Thrombectomy (clot retrieval catheter) up to for large vessel occlusions Antiplatelet / Anticoagulant: Aspirin, Clopidogrel, or DOAC (Apixaban, Dabigatran for AFib)",
+    "warning": "Any acute focal neurological deficit requires immediate code-stroke emergency care."
+  },
+  {
+    "id": "anemia",
+    "symptoms": [
+      "Profound chronic fatigue, weakness, and exercise intolerance",
+      "Pallor of skin, conjunctiva, nailbeds, and oral mucosa",
+      "Shortness of breath, dizziness, and rapid or irregular heartbeat (palpitations)",
+      "Cold hands and feet and brittle spoon-shaped nails (koilonychia)",
+      "Unusual non-food cravings (pica: ice, dirt, chalk, starch)",
+      "Angular cheilitis (cracks at corners of mouth) and sore, smooth tongue (glossitis)"
+    ],
+    "prevention": [
+      "Consuming iron-rich foods: green leafy vegetables (spinach, methi), lentils, beans, jaggery, red meat, poultry",
+      "Combining iron foods with Vitamin C (lemons, amla, oranges) to enhance bioavailability",
+      "Avoiding drinking tea or coffee with meals (tannins inhibit iron absorption)",
+      "Prophylactic iron-folic acid supplementation during pregnancy and adolescence (Anemia Mukt Bharat)",
+      "Routine deworming (Albendazole 400mg bi-annually) to prevent hookworm blood loss"
+    ],
+    "title": "Anemia (Iron Deficiency & Nutritional)",
+    "category": "Cardiovascular & Blood",
+    "icon": "bloodtype",
+    "summary": "Reduction in total circulating red blood cell mass or hemoglobin concentration impairing systemic oxygen transport.",
+    "aliases": [
+      "anemia iron deficiency nutritional",
+      "anemia"
+    ],
+    "medication": "Oral Iron Therapy: Ferrous Sulfate, Ferrous Ascorbate, or Ferrous Fumarate on an empty stomach Vitamin C co-prescribed to boost intestinal absorption Intravenous Iron: Ferric Carboxymaltose (FCM) or Iron Sucrose for severe anemia or malabsorption Blood Transfusion (Packed RBCs) for hemodynamically unstable severe anemia",
+    "warning": "Hemoglobin < 6.0 g/dL with resting chest pain, syncope, or severe dyspnea."
+  },
+  {
+    "id": "leukemia",
+    "symptoms": [
+      "Frequent, recurrent, or non-resolving infections and persistent fever",
+      "Easy bruising (ecchymoses), petechiae (tiny purple skin spots), frequent nosebleeds (epistaxis), bleeding gums",
+      "Severe persistent fatigue, pallor, and weakness",
+      "Painless swelling of lymph nodes in neck, armpits, or groin (lymphadenopathy)",
+      "Hepatosplenomegaly (enlarged liver/spleen causing abdominal fullness)",
+      "Bone and joint pain or tenderness (bone marrow expansion)"
+    ],
+    "prevention": [
+      "No routine lifestyle prevention exists; avoiding high-dose ionizing radiation and industrial chemical solvents (benzene)",
+      "Smoking cessation (reduces risk of Acute Myeloid Leukemia - AML)",
+      "Early medical evaluation of unexplained persistent fever, cytopenias, or bleeding"
+    ],
+    "title": "Leukemia",
+    "category": "Cardiovascular & Blood",
+    "icon": "science",
+    "summary": "Malignant hematologic neoplasms characterized by uncontrolled proliferation of abnormal leukemic white blood cells in bone marrow.",
+    "aliases": [
+      "leukemia"
+    ],
+    "medication": "Systemic Chemotherapy: Induction and consolidation regimens (Cytarabine, Daunorubicin, Vincristine) Targeted Therapies: Tyrosine Kinase Inhibitors (Imatinib / Gleevec, Dasatinib) for BCR-ABL+ Chronic Myeloid Leukemia (CML) Immunotherapy: Monoclonal antibodies (Rituximab, Blinatumomab), CAR-T cell therapy Definitive Curative Option: Allogeneic or Autologous Hematopoietic Stem Cell / Bone Marrow Transplantation",
+    "warning": "Neutropenic fever (temperature > 100.4°F with ANC < 500), intracranial hemorrhage, or leukostasis."
+  },
+  {
+    "id": "asthma",
+    "symptoms": [
+      "Recurrent wheezing (high-pitched whistling sound during exhalation)",
+      "Shortness of breath (dyspnea) and rapid breathing",
+      "Chest tightness or feeling of constriction",
+      "Chronic coughing, particularly at night, early morning, or after exercise",
+      "Difficulty speaking in full sentences during exacerbations"
+    ],
+    "prevention": [
+      "Identifying and avoiding personal allergen triggers (dust mites, pollen, pet dander, mold, tobacco smoke)",
+      "Using mattress encasings, washing bedding in hot water, and running HEPA air purifiers",
+      "Annual Influenza vaccination and Pneumococcal vaccination",
+      "Pre-medication with fast-acting bronchodilator prior to cold-weather exercise"
+    ],
+    "title": "Asthma",
+    "category": "Respiratory",
+    "icon": "air",
+    "summary": "Chronic inflammatory airway disorder causing bronchial hyperresponsiveness, reversible airflow obstruction, and bronchospasm.",
+    "aliases": [
+      "asthma"
+    ],
+    "medication": "Controller Medications (Daily Maintenance): Inhaled Corticosteroids (ICS: Fluticasone, Budesonide) + Long-Acting Beta Agonists (LABA: Formoterol, Salmeterol) Reliever Medications (Acute Rescue): Fast-acting Bronchodilators (Albuterol / Salbutamol Inhaler puffs PRN) SMART Protocol: Single Inhaler Maintenance and Reliever Therapy (Budesonide-Formoterol) Oral Leukotriene Receptor Antagonists: Montelukast",
+    "warning": "Peak expiratory flow < 50% predicted, silent chest, severe cyanosis, inability to complete full words."
+  },
+  {
+    "id": "copd",
+    "symptoms": [
+      "Progressive shortness of breath (dyspnea), worsening during routine daily activities",
+      "Chronic productive cough with mucus production (\"smoker’s cough\")",
+      "Frequent recurrent respiratory tract infections",
+      "Wheezing, fatigue, and chest tightness",
+      "Advanced signs: Barrel chest deformity, pursed-lip breathing, peripheral edema, cyanosis"
+    ],
+    "prevention": [
+      "Absolute and immediate smoking cessation (slows rate of FEV1 decline)",
+      "Minimizing exposure to biomass fuel cookstove smoke, workplace dust, and industrial fumes",
+      "Annual Influenza vaccine and Pneumococcal conjugate vaccines (PCV20 / PPSV23)",
+      "Wearing N95 particulate masks in high air pollution (AQI > 200) environments"
+    ],
+    "title": "COPD (Chronic Obstructive Pulmonary Disease)",
+    "category": "Respiratory",
+    "icon": "pulmonology",
+    "summary": "Progressive, non-fully reversible airflow limitation encompassing chronic bronchitis and alveolar emphysema.",
+    "aliases": [
+      "copd chronic obstructive pulmonary disease",
+      "copd"
+    ],
+    "medication": "Inhaled bronchodilators and other controller medicines may be used; a clinician should tailor the inhaler plan and review technique.",
+    "warning": "Acute exacerbation with severe dyspnea, acute confusion, cyanosis, or accessory muscle exhaustion."
+  },
+  {
+    "id": "pneumonia",
+    "symptoms": [
+      "Cough producing purulent yellow, green, or rust-colored sputum",
+      "High fever, shaking chills, and profuse diaphoresis",
+      "Sharp pleuritic chest pain that worsens with deep breathing or coughing",
+      "Shortness of breath (dyspnea) and rapid shallow tachypnea",
+      "Severe fatigue, loss of appetite, and confusion in elderly patients"
+    ],
+    "prevention": [
+      "Pneumococcal Vaccines (PCV13, PCV15, PCV20, PPSV23) for children, seniors (>65), and immunocompromised",
+      "Annual seasonal Influenza vaccination and COVID-19 booster vaccines",
+      "Strict hand hygiene, smoking cessation, and adequate nutrition",
+      "Aspiration precautions in stroke and elderly patients"
+    ],
+    "title": "Pneumonia",
+    "category": "Respiratory",
+    "icon": "coronavirus",
+    "summary": "Acute inflammatory consolidation of the pulmonary parenchyma caused by bacterial, viral, or fungal pathogens.",
+    "aliases": [
+      "pneumonia"
+    ],
+    "medication": "Community-Acquired Bacterial Pneumonia (Empiric First-Line): Outpatient: High-dose Amoxicillin or Amoxicillin-Clavulanate + Azithromycin or Doxycycline Inpatient: Ceftriaxone + Azithromycin or Respiratory Fluoroquinolone Viral Pneumonia: Oseltamivir for Influenza; supportive oxygen and chest physiotherapy",
+    "warning": "CURB-65 criteria >= 2: Confusion, Urea > 7 mmol/L, Respiratory rate >= 30, BP < 90/60, Age >= 65."
+  },
+  {
+    "id": "bronchitis",
+    "symptoms": [
+      "Persistent cough yielding clear, yellow, or greenish mucus (lasting 1-3 weeks)",
+      "Retrosternal chest burning or discomfort",
+      "Low-grade fever and mild chills",
+      "Sore throat, nasal congestion, and body aches",
+      "Mild wheezing and fatigue"
+    ],
+    "prevention": [
+      "Avoiding cigarette smoking and secondhand tobacco smoke exposure",
+      "Wearing protective particulate masks in polluted or dusty workplaces",
+      "Frequent hand washing and seasonal viral vaccinations"
+    ],
+    "title": "Bronchitis (Acute & Chronic)",
+    "category": "Respiratory",
+    "icon": "air",
+    "summary": "Inflammation of the bronchial mucous membranes leading to hypersecretion of mucus and persistent cough.",
+    "aliases": [
+      "bronchitis acute chronic",
+      "bronchitis"
+    ],
+    "medication": "Acute Bronchitis is % Viral: Antibiotics are NOT indicated routinely Mucolytics and Expectorants: Guaifenesin to thin airway secretions Bronchodilators: Inhaled Salbutamol/Albuterol for patients with documented wheezing/bronchospasm Cough Soothers: Honey (for patients yr), warm steam inhalation, throat lozenges",
+    "warning": "Cough lasting >3 weeks with hemoptysis (blood in sputum), high fever > 102°F, or dyspnea."
+  },
+  {
+    "id": "alzheimers",
+    "symptoms": [
+      "Progressive memory loss affecting recent conversations and names",
+      "Confusion regarding time, dates, and geographic orientation",
+      "Difficulty performing familiar multi-step tasks (cooking, managing finances)",
+      "Language impairment (struggling to find common words / anomia)",
+      "Poor judgment, misplacing items in unusual places",
+      "Marked changes in mood, personality, social withdrawal, or paranoia"
+    ],
+    "prevention": [
+      "Continuous lifelong cognitive stimulation (puzzles, reading, learning new languages/instruments)",
+      "Regular aerobic exercise (increases cerebral perfusion and BDNF)",
+      "MIND / Mediterranean diet rich in leafy greens, berries, nuts, olive oil, and fish",
+      "Controlling cardiovascular risk factors: hypertension, diabetes, cholesterol",
+      "Maintaining active social engagement and treating hearing loss"
+    ],
+    "title": "Alzheimer's Disease",
+    "category": "Neurological & Psychiatric",
+    "icon": "psychology",
+    "summary": "Progressive neurodegenerative disorder characterized by amyloid-beta plaques and tau tangles causing irreversible dementia.",
+    "aliases": [
+      "alzheimer s disease",
+      "alzheimers"
+    ],
+    "medication": "Cholinesterase Inhibitors (Symptom Stabilizers): Donepezil, Rivastigmine (transdermal patch), Galantamine NMDA Receptor Antagonists: Memantine Disease-Modifying Monoclonal Antibodies: Lecanemab / Donanemab (clears brain amyloid plaques in early MCI/mild dementia stage) Behavioral Management: Environmental structuring, sleep hygiene, and cognitive therapy",
+    "warning": "Severe wandering, acute delirium, hallucinations, or inability to safely swallow."
+  },
+  {
+    "id": "parkinsons",
+    "symptoms": [
+      "Resting tremor: characteristic unilateral \"pill-rolling\" tremor of fingers/hand",
+      "Bradykinesia: extreme slowness of voluntary movements (micrographia, masked facies)",
+      "Muscle rigidity: \"cogwheel\" resistance to passive limb movement",
+      "Postural instability: impaired balance and shuffling, festinating gait",
+      "Non-motor symptoms: anosmia (loss of smell), REM sleep behavior disorder, constipation, depression"
+    ],
+    "prevention": [
+      "Regular high-intensity aerobic exercise, boxing, or dance (neuroprotective benefits)",
+      "Dietary antioxidants (green tea, Mediterranean diet)",
+      "Avoiding occupational exposure to pesticides (paraquat, rotenone) and heavy metals"
+    ],
+    "title": "Parkinson's Disease",
+    "category": "Neurological & Psychiatric",
+    "icon": "elderly",
+    "summary": "Neurodegenerative movement disorder caused by loss of dopaminergic neurons in the substantia nigra pars compacta.",
+    "aliases": [
+      "parkinson s disease",
+      "parkinsons"
+    ],
+    "medication": "Dopamine Replacement (Gold Standard): Levodopa-Carbidopa Dopamine Agonists: Pramipexole, Ropinirole, Rotigotine transdermal MAO-B Inhibitors: Rasagiline, Selegiline, Safinamide COMT Inhibitors: Entacapone",
+    "warning": "Severe dysphagia, recurrent fall injuries, or acute dopamine agonist psychosis."
+  },
+  {
+    "id": "epilepsy",
+    "symptoms": [
+      "Generalized Tonic-Clonic: Sudden loss of consciousness, body stiffening (tonic), violent rhythmic jerking (clonic), tongue biting, incontinence",
+      "Absence Seizures: Brief staring spells (5-10s) with sudden loss of awareness",
+      "Focal Seizures: Localized sensory hallucinations, motor twitching, or emotional surges with/without impaired awareness",
+      "Post-ictal state: Confusion, drowsiness, headache, and amnesia following the event"
+    ],
+    "prevention": [
+      "Wearing helmets during cycling/sports to prevent traumatic brain injury (TBI)",
+      "Comprehensive perinatal care to prevent birth asphyxia and neonatal infections",
+      "Consistent sleep schedules (sleep deprivation is a major seizure trigger)",
+      "Avoiding flashing strobe lights (in photosensitive epilepsy) and limiting alcohol"
+    ],
+    "title": "Epilepsy",
+    "category": "Neurological & Psychiatric",
+    "icon": "flash_on",
+    "summary": "Chronic neurological disorder characterized by recurrent, unprovoked paroxysmal electrical discharges in the cerebral cortex.",
+    "aliases": [
+      "epilepsy"
+    ],
+    "medication": "Anti-Seizure Medications (ASMs / Antiepileptics tailored to seizure type): Broad Spectrum: Levetiracetam, Lamotrigine, Sodium Valproate, Topiramate Focal Seizures: Carbamazepine, Oxcarbazepine, Lacosamide Emergency Rescue (Status Epilepticus mins): Lorazepam, Midazolam nasal spray, or Rectal Diazepam",
+    "warning": "Status epilepticus (seizure lasting >5 mins or multiple seizures without regaining consciousness between)."
+  },
+  {
+    "id": "multiple-sclerosis",
+    "symptoms": [
+      "Optic neuritis: unilateral painful vision loss or blurring",
+      "Numbness, tingling (paresthesias), or muscle weakness in one or more limbs",
+      "Lhermitte’s sign: electric-shock sensation down the spine upon neck flexion",
+      "Ataxia, vertigo, uncoordinated gait, and intention tremors",
+      "Uhthoff’s phenomenon: transient worsening of neurological symptoms with elevated body temperature",
+      "Severe chronic fatigue, spasticity, and neurogenic bladder dysfunction"
+    ],
+    "prevention": [
+      "Maintaining optimal serum Vitamin D levels (deficiency linked to MS risk)",
+      "Complete avoidance of cigarette smoking (smoking accelerates disease progression)",
+      "Treating and preventing Epstein-Barr Virus (EBV) and other viral triggers"
+    ],
+    "title": "Multiple Sclerosis (MS)",
+    "category": "Neurological & Psychiatric",
+    "icon": "sensors",
+    "summary": "Chronic autoimmune demyelinating disease of the central nervous system attacking myelin sheaths and oligodendrocytes.",
+    "aliases": [
+      "multiple sclerosis ms",
+      "multiple sclerosis"
+    ],
+    "medication": "Relapse treatment and disease-modifying therapies require neurologist guidance and safety monitoring based on disease activity.",
+    "warning": "Acute severe vision loss, complete paraparesis, or acute urinary retention."
+  },
+  {
+    "id": "depression",
+    "symptoms": [
+      "Persistent depressed, empty, or sad mood lasting > 2 weeks",
+      "Anhedonia: marked loss of interest or pleasure in all activities",
+      "Significant unintentional weight loss or gain, appetite changes",
+      "Insomnia (early morning awakening) or hypersomnia",
+      "Psychomotor agitation or retardation and debilitating fatigue",
+      "Feelings of worthlessness, excessive guilt, indecisiveness",
+      "Recurrent thoughts of death, suicidal ideation, or suicide attempts"
+    ],
+    "prevention": [
+      "Regular physical exercise (stimulates neurogenesis and endorphins)",
+      "Stress management techniques, mindfulness, and cognitive reframing",
+      "Building and maintaining strong social support networks",
+      "Ensuring regular sleep-wake schedules and limiting alcohol/substances"
+    ],
+    "title": "Depression (Major Depressive Disorder)",
+    "category": "Neurological & Psychiatric",
+    "icon": "mood_bad",
+    "summary": "Common psychiatric mood disorder characterized by persistent sadness, loss of interest, and cognitive-vegetative impairments.",
+    "aliases": [
+      "depression major depressive disorder",
+      "depression"
+    ],
+    "medication": "First-Line Antidepressants (Selective Serotonin Reuptake Inhibitors - SSRIs): Sertraline, Escitalopram, Fluoxetine SNRIs: Duloxetine, Venlafaxine XR Atypical Antidepressants: Bupropion, Mirtazapine",
+    "warning": "Active suicidal ideation with intent or plan; call emergency psychiatric support immediately."
+  },
+  {
+    "id": "anxiety",
+    "symptoms": [
+      "Excessive, uncontrollable worry regarding everyday events (GAD)",
+      "Autonomic arousal: palpitations, tachycardia, sweating, trembling",
+      "Restlessness, feeling \"on edge\", and muscle tension",
+      "Shortness of breath, hyperventilation, dizziness, dry mouth",
+      "Panic Attacks: Sudden surges of intense fear with feeling of dying or losing control",
+      "Avoidance behaviors and difficulty concentrating"
+    ],
+    "prevention": [
+      "Limiting or eliminating caffeine, energy drinks, and alcohol intake",
+      "Daily practice of diaphragmatic breathing, yoga, and meditation",
+      "Consistent aerobic physical exercise and healthy sleep hygiene"
+    ],
+    "title": "Anxiety Disorders",
+    "category": "Neurological & Psychiatric",
+    "icon": "psychology_alt",
+    "summary": "Group of mental health conditions characterized by excessive, unrealistic fear, worry, and autonomic hyperactivity.",
+    "aliases": [
+      "anxiety disorders",
+      "anxiety"
+    ],
+    "medication": "First-Line Pharmacotherapy: SSRIs or SNRIs (Venlafaxine, Duloxetine) Non-Benzodiazepine Anxiolytic: Buspirone Somatic Symptom Control: Beta-blockers Short-Term Acute Crisis: Benzodiazepines",
+    "warning": "Severe panic attack with chest pain mimicking myocardial infarction (rule out cardiac causes)."
+  },
+  {
+    "id": "diabetes",
+    "symptoms": [
+      "Polyuria (frequent urination, especially at night)",
+      "Polydipsia (excessive unquenchable thirst)",
+      "Polyphagia (extreme hunger despite eating)",
+      "Unexplained weight loss (prominent in Type 1)",
+      "Blurry vision, recurrent skin/fungal infections, slow-healing sores",
+      "Peripheral neuropathy: tingling, numbness, or burning pain in feet and hands"
+    ],
+    "prevention": [
+      "Type 1 Diabetes: Autoimmune etiology (no established prevention)",
+      "Type 2 Diabetes: Low-glycemic, high-fiber, whole-grain diet; eliminating refined sugars and sugary drinks",
+      "150 minutes of moderate aerobic and resistance exercise weekly",
+      "Maintaining optimal body weight (5-7% weight reduction prevents T2D onset in prediabetes)"
+    ],
+    "title": "Diabetes Mellitus (Type 1 & Type 2)",
+    "category": "Endocrine & Metabolic",
+    "icon": "water_drop",
+    "summary": "Metabolic disorder characterized by chronic hyperglycemia resulting from defects in insulin secretion, insulin action, or both.",
+    "aliases": [
+      "diabetes mellitus type 1 type 2",
+      "diabetes",
+      "blood sugar"
+    ],
+    "medication": "Insulin or glucose-lowering medicines may be prescribed depending on diabetes type, glucose levels, kidney function, and other factors.",
+    "warning": "Diabetic Ketoacidosis (DKA): fruity breath, Kussmaul breathing, vomiting; or severe hypoglycemia (blood glucose < 54 mg/dL)."
+  },
+  {
+    "id": "hypothyroidism",
+    "symptoms": [
+      "Severe chronic fatigue, lethargy, and sluggishness",
+      "Unexplained weight gain and difficulty losing weight",
+      "Cold intolerance (feeling cold when others are comfortable)",
+      "Dry, coarse, scaly skin and brittle thinning hair",
+      "Chronic constipation, muscle aches, and stiffness",
+      "Puffy face, periorbital edema, hoarse voice, and bradycardia",
+      "Impaired memory (\"brain fog\"), depression, and heavy/irregular menses"
+    ],
+    "prevention": [
+      "Universal Salt Iodization (consuming adequately iodized household table salt)",
+      "Adequate dietary intake of selenium and zinc",
+      "Routine TSH screening in pregnancy, newborns, and individuals with autoimmune history"
+    ],
+    "title": "Hypothyroidism (Underactive Thyroid)",
+    "category": "Endocrine & Metabolic",
+    "icon": "thermostat_auto",
+    "summary": "Clinical syndrome resulting from deficient production of thyroid hormones (T3 and T4) by the thyroid gland.",
+    "aliases": [
+      "hypothyroidism underactive thyroid",
+      "hypothyroidism"
+    ],
+    "medication": "Hormone Replacement Therapy (Curative Standard): Synthetic Levothyroxine Sodium Administration Rule: Must be taken once daily in the morning on an empty stomach with plain water at least before breakfast Target: Normalize serum TSH into reference range ( - mIU/L; tighter in pregnancy)",
+    "warning": "Myxedema Coma: severe hypothermia, profound bradycardia, hypotension, and altered mental status."
+  },
+  {
+    "id": "hyperthyroidism",
+    "symptoms": [
+      "Unexplained rapid weight loss despite increased appetite",
+      "Tachycardia (resting HR > 100 bpm), palpitations, or atrial fibrillation",
+      "Heat intolerance and profuse sweating (warm, moist skin)",
+      "Nervousness, anxiety, emotional lability, and insomnia",
+      "Fine resting tremors in outstretched hands and fingers",
+      "Frequent bowel movements or diarrhea",
+      "Graves’ Disease Signs: Exophthalmos (bulging proptotic eyes) and diffuse goiter"
+    ],
+    "prevention": [
+      "Most cases are autoimmune (Graves’ disease) without routine prevention",
+      "Avoiding excessive pharmacological iodine intake and kelp/seaweed supplements",
+      "Smoking cessation (smoking dramatically worsens Graves’ ophthalmopathy)"
+    ],
+    "title": "Hyperthyroidism (Overactive Thyroid)",
+    "category": "Endocrine & Metabolic",
+    "icon": "bolt",
+    "summary": "Hypermetabolic state resulting from elevated circulating concentrations of free thyroid hormones (T4 and T3).",
+    "aliases": [
+      "hyperthyroidism overactive thyroid",
+      "hyperthyroidism"
+    ],
+    "medication": "Antithyroid medicines, beta-blockers, radioactive iodine, or surgery may be considered depending on the cause; specialist monitoring is important.",
+    "warning": "Thyroid Storm: High fever (>104°F), extreme tachycardia (>140 bpm), delirium, agitation, or heart failure."
+  },
+  {
+    "id": "gout",
+    "symptoms": [
+      "Sudden, excruciating acute monoarticular joint pain waking patient from sleep",
+      "Podagra: 1st metatarsophalangeal joint of big toe affected in >50% of initial attacks",
+      "Severe joint erythema, swelling, intense warmth, and extreme tenderness (even bedsheet hurts)",
+      "Tophi: Chalky nodular deposits of urate crystals on ears, elbows, or fingers in chronic gout",
+      "Fever and chills during acute severe polyarticular flares"
+    ],
+    "prevention": [
+      "Limiting purine-rich foods: red meat, organ meats (liver, kidneys), shellfish, anchovies, sardines",
+      "Avoiding alcohol (especially beer) and high-fructose corn syrup sodas",
+      "Maintaining high fluid hydration (> 2.5 - 3 liters water daily)",
+      "Gradual weight loss and consumption of low-fat dairy and cherries (uricosuric effect)"
+    ],
+    "title": "Gout (Hyperuricemic Arthritis)",
+    "category": "Endocrine & Metabolic",
+    "icon": "footprint",
+    "summary": "Inflammatory crystal arthropathy caused by monosodium urate monohydrate crystal deposition in joints and soft tissues.",
+    "aliases": [
+      "gout hyperuricemic arthritis",
+      "gout"
+    ],
+    "medication": "Anti-inflammatory treatment for a flare and urate-lowering therapy for prevention may be used; a clinician should choose based on kidney function and other risks.",
+    "warning": "Septic arthritis must be ruled out via joint aspiration if joint is hot and swollen with high fever."
+  },
+  {
+    "id": "lupus",
+    "symptoms": [
+      "Malar rash: classic fixed erythema over cheeks and bridge of nose (\"butterfly rash\")",
+      "Photosensitivity: skin rash reaction to sunlight or UV exposure",
+      "Non-erosive symmetric polyarthritis and morning joint stiffness",
+      "Unexplained persistent fever, profound fatigue, and hair loss (alopecia)",
+      "Oral or nasopharyngeal painless ulcers",
+      "Pleuritic chest pain (pleuritis / pericarditis) and Lupus Nephritis (proteinuria, leg edema)"
+    ],
+    "prevention": [
+      "Strict sun and UV protection: broad-spectrum SPF 50+ sunscreen, UV-protective clothing, wide hats",
+      "Avoiding physical and emotional stress triggers and preventing infections",
+      "Smoking cessation (smoking reduces Hydroxychloroquine efficacy)",
+      "Routine surveillance of kidney function (urine protein-to-creatinine ratio)"
+    ],
+    "title": "Systemic Lupus Erythematosus (Lupus)",
+    "category": "Autoimmune & Musculoskeletal",
+    "icon": "spa",
+    "summary": "Prototypic systemic autoimmune disease with antinuclear autoantibodies (ANA) and immune complex deposition in multiple organ systems.",
+    "aliases": [
+      "systemic lupus erythematosus lupus",
+      "lupus"
+    ],
+    "medication": "Baseline Foundation Therapy (Universal for all SLE patients): Hydroxychloroquine - reduces flares and organ damage Acute Flare Control: Oral Corticosteroids or pulse Methylprednisolone Immunosuppressive Agents: Mycophenolate Mofetil, Methotrexate, Azathioprine, Cyclophosphamide (for severe nephritis)",
+    "warning": "Rapidly rising serum creatinine, gross hematuria, severe chest pain, or lupus cerebritis (seizures/psychosis)."
+  },
+  {
+    "id": "rheumatoid-arthritis",
+    "symptoms": [
+      "Symmetric tender, warm, swollen joints (MCP, PIP joints of hands, wrists, MTP of feet)",
+      "Prolonged morning joint stiffness lasting > 1 hour",
+      "Chronic fatigue, low-grade fever, and unintentional weight loss",
+      "Subcutaneous rheumatoid nodules over pressure points (elbows)",
+      "Progressive deformities: Swan-neck, Boutonnière, ulnar deviation, and carpal tunnel syndrome"
+    ],
+    "prevention": [
+      "No preventative vaccine; absolute smoking cessation (smoking strongly triggers citrullinated protein antibodies - anti-CCP)",
+      "Early aggressive treatment within 3 months of symptom onset prevents irreversible joint deformities",
+      "Anti-inflammatory Mediterranean diet and gentle range-of-motion exercises"
+    ],
+    "title": "Rheumatoid Arthritis (RA)",
+    "category": "Autoimmune & Musculoskeletal",
+    "icon": "joint",
+    "summary": "Chronic systemic inflammatory autoimmune disease causing symmetric polyarticular synovitis, cartilage destruction, and bone erosions.",
+    "aliases": [
+      "rheumatoid arthritis ra",
+      "rheumatoid arthritis"
+    ],
+    "medication": "Conventional Synthetic DMARDs (Cornerstone of cure & remission): Methotrexate Hydroxychloroquine, Sulfasalazine, Leflunomide Biologic DMARDs (for refractory disease):",
+    "warning": "Atlantoaxial cervical spine subluxation (neck pain, neurological weakness) or systemic rheumatoid vasculitis."
+  },
+  {
+    "id": "osteoporosis",
+    "symptoms": [
+      "Typically silent and asymptomatic until a low-trauma fragility fracture occurs",
+      "Loss of height over time (> 1.5 inches / 4 cm)",
+      "Stooped or kyphotic posture (\"dowager’s hump\")",
+      "Sudden severe back pain caused by fractured or collapsed vertebra",
+      "Fragility fractures occurring from simple falls from standing height (hip, wrist, spine)"
+    ],
+    "prevention": [
+      "Lifelong weight-bearing and resistance training exercises (brisk walking, lifting weights, stair climbing)",
+      "Adequate dietary Calcium intake (1,000 - 1,200 mg/day from dairy, leafy greens, fortified foods)",
+      "Adequate Vitamin D3 intake (800 - 2,000 IU/day) and safe sunlight exposure",
+      "Complete avoidance of tobacco smoking and limiting alcohol consumption",
+      "Fall-prevention measures in homes for elderly individuals"
+    ],
+    "title": "Osteoporosis",
+    "category": "Autoimmune & Musculoskeletal",
+    "icon": "bone",
+    "summary": "Systemic skeletal disorder characterized by low bone mineral density (T-score <= -2.5) and microarchitectural deterioration.",
+    "aliases": [
+      "osteoporosis"
+    ],
+    "medication": "Antiresorptive Bisphosphonates (First-Line): Alendronate Risedronate, Ibandronate, or Zoledronic Acid RANKL Inhibitor: Denosumab",
+    "warning": "Acute inability to bear weight after fall (hip fracture requires emergent orthopedic fixation)."
+  },
+  {
+    "id": "fibromyalgia",
+    "symptoms": [
+      "Widespread, diffuse musculoskeletal aching and stiffness lasting > 3 months (bilateral, above and below waist)",
+      "Debilitating chronic fatigue and unrefreshing sleep (waking up tired)",
+      "\"Fibro Fog\": Cognitive difficulties with memory, mental clarity, and focus",
+      "Multiple tender trigger points upon palpation",
+      "Associated conditions: Tension headaches, migraines, irritable bowel syndrome (IBS), temporomandibular joint (TMJ) disorders, numbness"
+    ],
+    "prevention": [
+      "Stress management, cognitive behavioral coping techniques, and pacing daily activities",
+      "Consistent, gentle low-impact aerobic exercise (warm-water hydrotherapy, walking, tai chi, yoga)",
+      "Maintaining strict sleep hygiene and regular circadian sleep cycles"
+    ],
+    "title": "Fibromyalgia",
+    "category": "Autoimmune & Musculoskeletal",
+    "icon": "accessibility_new",
+    "summary": "Chronic centralized pain sensitivity syndrome characterized by widespread musculoskeletal pain, sleep disturbance, and cognitive dysfunction.",
+    "aliases": [
+      "fibromyalgia"
+    ],
+    "medication": "Neurochemical Pain Modulators (FDA/NCDC Approved): Gabapentinoids: Pregabalin or Gabapentin Serotonin-Norepinephrine Reuptake Inhibitors (SNRIs): Duloxetine, Milnacipran Tricyclic Antidepressants: Low-dose Amitriptyline",
+    "warning": "Severe comorbid depression with crisis thoughts; call Tele-MANAS (14416)."
+  },
+  {
+    "id": "gerd",
+    "symptoms": [
+      "Heartburn (pyrosis): burning substernal pain behind breastbone, often after meals or when lying down",
+      "Acid regurgitation of sour or bitter gastric liquid into mouth/throat",
+      "Dysphagia (difficulty swallowing) or sensation of a lump in throat (globus)",
+      "Chronic dry cough, morning hoarseness, throat clearing, and wheezing (reflux laryngitis)",
+      "Chest pain mimicking angina and dental enamel erosion"
+    ],
+    "prevention": [
+      "Eating smaller, more frequent meals rather than large heavy dinners",
+      "Avoiding lying down for at least 3 hours following a meal",
+      "Elevating the head of the bed by 6-8 inches (using bed risers or wedge pillows)",
+      "Avoiding dietary triggers: spicy foods, high-fat meals, chocolate, caffeine, citrus, tomato sauces, peppermint, alcohol",
+      "Weight loss and avoiding tight-fitting abdominal garments"
+    ],
+    "title": "Gastroesophageal Reflux Disease (GERD)",
+    "category": "Gastrointestinal & Digestive",
+    "icon": "stomach",
+    "summary": "Chronic gastrointestinal disorder where acidic gastric contents persistently reflux upward into the esophagus causing mucosal irritation.",
+    "aliases": [
+      "gastroesophageal reflux disease gerd",
+      "gerd",
+      "acid reflux"
+    ],
+    "medication": "Acid-reducing medicines such as PPIs or H2 blockers may be recommended after assessment; persistent or alarm symptoms need clinical review.",
+    "warning": "Progressive dysphagia (food getting stuck), painful swallowing (odynophagia), vomiting blood (hematemesis), or unexplained weight loss."
+  },
+  {
+    "id": "ibs",
+    "symptoms": [
+      "Recurrent abdominal pain or cramping related to defecation (relieved or worsened after bowel movement)",
+      "Change in stool frequency (diarrhea >3 times/day or constipation <3 times/week)",
+      "Change in stool consistency (hard/lumpy or loose/watery)",
+      "Abdominal bloating, visible distension, and excess gas/flatulence",
+      "Feeling of incomplete bowel evacuation and mucus in stool"
+    ],
+    "prevention": [
+      "Stress management, gut-directed hypnotherapy, and regular moderate exercise",
+      "Structured Low-FODMAP Diet trial (reducing fermentable oligosaccharides, disaccharides, monosaccharides, and polyols)",
+      "Eating meals at regular scheduled times and drinking plenty of water",
+      "Soluble fiber supplementation (Psyllium husk / Isabgol)"
+    ],
+    "title": "Irritable Bowel Syndrome (IBS)",
+    "category": "Gastrointestinal & Digestive",
+    "icon": "nutrition",
+    "summary": "Common disorder of gut-brain interaction characterized by recurrent abdominal pain and altered bowel habits (IBS-D, IBS-C, IBS-M).",
+    "aliases": [
+      "irritable bowel syndrome ibs",
+      "ibs"
+    ],
+    "medication": "Antispasmodics for Cramping: Dicyclomine, Hyoscine, Mebeverine IBS with Diarrhea (IBS-D): Loperamide, Rifaximin, Alosetron IBS with Constipation (IBS-C): Polyethylene Glycol, Lubiprostone, Linaclotide Neuromodulators: Low-dose Tricyclic Antidepressants or SSRIs",
+    "warning": "Unintentional weight loss, iron deficiency anemia, hematochezia (blood in stool), or onset after age 50."
+  },
+  {
+    "id": "peptic-ulcer",
+    "symptoms": [
+      "Burning epigastric gnawing pain between navel and breastbone",
+      "Duodenal Ulcer: Pain occurs 2-3 hours after meals or at night, relieved by food or antacids",
+      "Gastric Ulcer: Pain worsened soon after eating food, accompanied by nausea and anorexia",
+      "Early satiety, abdominal fullness, bloating, and belching",
+      "Complications: Hematemesis (\"coffee-ground\" vomit) or melena (black tarry foul-smelling stools)"
+    ],
+    "prevention": [
+      "Avoiding chronic overuse of NSAIDs (Ibuprofen, Naproxen, Diclofenac, Aspirin)",
+      "Testing for and eradicating Helicobacter pylori infection",
+      "Complete avoidance of tobacco smoking (delays ulcer healing and increases recurrence)",
+      "Limiting alcohol consumption"
+    ],
+    "title": "Peptic Ulcer Disease (Gastric & Duodenal)",
+    "category": "Gastrointestinal & Digestive",
+    "icon": "healing",
+    "summary": "Discrete mucosal breach extending through the muscularis mucosae of the stomach (gastric) or proximal duodenum (duodenal).",
+    "aliases": [
+      "peptic ulcer disease gastric duodenal",
+      "peptic ulcer"
+    ],
+    "medication": "H. pylori Eradication Therapy (- Quadruple/Triple Protocol): High-Dose PPI Bismuth Subsalicylate + Metronidazole + Tetracycline Or Clarithromycin + Amoxicillin + PPI (if local resistance is low)",
+    "warning": "Sudden severe, sharp \"board-like\" abdominal rigidity (perforation) or massive GI bleeding (melena/hematemesis)."
+  },
+  {
+    "id": "celiac",
+    "symptoms": [
+      "Chronic watery or bulky, pale, foul-smelling diarrhea (steatorrhea)",
+      "Abdominal distension, cramping, bloating, and excessive flatulence",
+      "Unexplained weight loss and failure to thrive / stunted growth in children",
+      "Chronic fatigue and refractory Iron Deficiency Anemia (unresponsive to oral iron)",
+      "Dermatitis herpetiformis: intensely pruritic vesicular skin rash on elbows/knees",
+      "Osteopenia, recurrent aphthous mouth ulcers, and peripheral neuropathy"
+    ],
+    "prevention": [
+      "No preventative vaccine exists; lifelong 100% strict exclusion of all gluten from the diet completely prevents intestinal villous atrophy and lymphoma",
+      "Careful screening of first-degree relatives with anti-tTG IgA serology"
+    ],
+    "title": "Celiac Disease (Gluten Enteropathy)",
+    "category": "Gastrointestinal & Digestive",
+    "icon": "grass",
+    "summary": "Immune-mediated enteropathy triggered by dietary gluten ingestion in genetically susceptible individuals (HLA-DQ2/DQ8).",
+    "aliases": [
+      "celiac disease gluten enteropathy",
+      "celiac"
+    ],
+    "medication": "A strict gluten-free diet and correction of nutrient deficiencies are managed with clinician or dietitian support.",
+    "warning": "Severe celiac crisis: profuse diarrhea with hypokalemia, metabolic acidosis, and hypovolemic shock."
+  },
+  {
+    "id": "appendicitis",
+    "symptoms": [
+      "Dull visceral pain starting around periumbilical region (navel)",
+      "Migration of pain within 12-24 hours to the Right Lower Quadrant (McBurney’s point)",
+      "Marked tenderness, guarding, and rebound tenderness in right iliac fossa",
+      "Pain worsened by coughing, walking, or sudden jarring movements",
+      "Anorexia (\"hamburger sign\"), nausea, and vomiting",
+      "Low-grade fever (100°F - 101°F) and leukocytosis"
+    ],
+    "prevention": [
+      "High-dietary-fiber intake (fruits, vegetables, whole grains) may reduce the incidence of fecalith formation",
+      "Prompt medical evaluation of acute migratory abdominal pain"
+    ],
+    "title": "Appendicitis",
+    "category": "Gastrointestinal & Digestive",
+    "icon": "emergency",
+    "summary": "Acute inflammation of the vermiform appendix typically initiated by luminal obstruction by a fecalith or lymphoid hyperplasia.",
+    "aliases": [
+      "appendicitis"
+    ],
+    "medication": "SURGICAL APPENDICECTOMY (Definitive Curative Gold Standard): Emergency Laparoscopic or Open Appendicectomy to surgically remove inflamed appendix before perforation Pre-Operative Fluid Resuscitation and NPO (nothing by mouth) Broad-Spectrum Antibiotics: Ceftriaxone + Metronidazole or Piperacillin-Tazobactam",
+    "warning": "Sudden relief of pain followed by diffuse severe generalized peritonitis indicates appendix rupture."
+  },
+  {
+    "id": "ckd",
+    "symptoms": [
+      "Early stages: Often entirely asymptomatic",
+      "Peripheral edema: bilateral swelling in feet, ankles, legs, and puffy eyelids",
+      "Fatigue, weakness, and exercise intolerance (renal anemia)",
+      "Changes in urination: nocturia (night urination), oliguria, foamy/bubbly urine (proteinuria)",
+      "Pruritus (generalized itchy skin from uremic toxins)",
+      "Nausea, loss of appetite, metallic taste in mouth, uremic breath, and intractable hypertension"
+    ],
+    "prevention": [
+      "Strict control of Blood Pressure (< 130/80 mmHg) and Blood Glucose (HbA1c < 7.0%)",
+      "Avoiding nephrotoxic medications (NSAIDs like Ibuprofen/Diclofenac, aminoglycosides, IV contrast dyes)",
+      "Low-sodium (< 2g/day) and tailored protein diet under nephrology guidance",
+      "Smoking cessation and routine screening of eGFR and urine albumin-to-creatinine ratio (uACR)"
+    ],
+    "title": "Chronic Kidney Disease (CKD)",
+    "category": "Renal & Urinary",
+    "icon": "kidneys",
+    "summary": "Progressive, irreversible loss of renal nephron architecture and excretory function lasting > 3 months.",
+    "aliases": [
+      "chronic kidney disease ckd",
+      "ckd"
+    ],
+    "medication": "Blood-pressure and kidney-protective medicines may slow progression; treatment depends on kidney function and laboratory monitoring.",
+    "warning": "Severe hyperkalemia (K+ > 6.5 mEq/L with ECG changes), pulmonary edema, uremic pericarditis, or encephalopathy."
+  },
+  {
+    "id": "kidney-stones",
+    "symptoms": [
+      "Renal Colic: Severe, excruciating, sharp spasmodic flank and back pain below the ribs",
+      "Pain radiating anteriorly downward to lower abdomen, groin, and testicle/labia",
+      "Hematuria: pink, red, or brown-colored urine (gross or microscopic)",
+      "Dysuria (painful urination), urinary frequency, and persistent urgency",
+      "Severe nausea, retching, and vomiting from autonomic co-stimulation"
+    ],
+    "prevention": [
+      "High daily fluid hydration: Drinking 3 - 4 liters of water daily to maintain clear urine volume > 2.5 L/day",
+      "Low-sodium diet (< 2g/day) to reduce urinary calcium excretion",
+      "Consuming normal dietary calcium (do not restrict calcium; calcium binds oxalate in gut)",
+      "Limiting high-oxalate foods (spinach, beet greens, nuts, dark chocolate, tea) and excess animal purines",
+      "Adding fresh lemon juice / citrus (citrate naturally inhibits crystal precipitation)"
+    ],
+    "title": "Kidney Stones (Nephrolithiasis)",
+    "category": "Renal & Urinary",
+    "icon": "grain",
+    "summary": "Solid crystalline mineral aggregations forming within the renal collecting system (calcium oxalate, uric acid, struvite, cystine).",
+    "aliases": [
+      "kidney stones nephrolithiasis",
+      "kidney stones"
+    ],
+    "medication": "Pain relief, hydration guidance, and medicines that help passage may be used for selected stones; urgent review is needed for obstruction, fever, or severe pain.",
+    "warning": "Obstructing stone accompanied by high fever and chills (infected hydronephrosis is a urological emergency)."
+  },
+  {
+    "id": "uti",
+    "symptoms": [
+      "Dysuria: sharp, burning or stinging pain during urination",
+      "Urinary urgency: intense, persistent, sudden urge to void",
+      "Urinary frequency: passing frequent small volumes of urine",
+      "Cloudy, dark, turbid, or strong foul-smelling urine",
+      "Suprapubic pelvic aching or pressure",
+      "Microscopic or gross hematuria (blood in urine)",
+      "Pyelonephritis Signs (Upper UTI): High fever, shaking chills, flank/loin pain, nausea, and vomiting"
+    ],
+    "prevention": [
+      "High water intake (drinking 2.5 - 3 liters daily to flush bacteria from urinary tract)",
+      "Wiping strictly from front to back after voiding or defecation",
+      "Urinating promptly before and after sexual intercourse",
+      "Avoiding irritating feminine sprays, harsh perfumes, and vaginal douching",
+      "Wearing breathable cotton underwear and avoiding holding urine for extended periods"
+    ],
+    "title": "Urinary Tract Infection (UTI / Cystitis)",
+    "category": "Renal & Urinary",
+    "icon": "water_bottle",
+    "summary": "Microbial infection of the urinary tract (most commonly uropathogenic Escherichia coli) affecting the bladder (cystitis) or kidneys (pyelonephritis).",
+    "aliases": [
+      "urinary tract infection uti cystitis",
+      "uti",
+      "urinary infection"
+    ],
+    "medication": "First-Line Targeted Antibiotic Therapy (Uncomplicated Cystitis): Nitrofurantoin Monohydrate/Macrocrystals Trimethoprim-Sulfamethoxazole Fosfomycin Trometamol",
+    "warning": "High fever, rigors, flank pain, severe vomiting, or signs of urosepsis (hypotension, altered sensorium)."
+  },
+  {
+    "id": "eczema",
+    "symptoms": [
+      "Intense, severe pruritus (itching), often worsening at night (\"the itch that rashes\")",
+      "Dry, erythematous (red), scaly, excoriated patches of skin",
+      "Flexural predilection: creases of elbows (antecubital), behind knees (popliteal), neck, wrists",
+      "Vesicles, weeping serous exudate, and crusting during acute flares",
+      "Lichenification: thickened, leathery, hyperpigmented skin from chronic scratching"
+    ],
+    "prevention": [
+      "Liberal, daily application of bland ceramide-rich emollient moisturizers (applied within 3 minutes post-bathing on damp skin)",
+      "Short, lukewarm showers (< 10 minutes) using soap-free mild synthetic cleansers",
+      "Wearing soft, loose, 100% breathable cotton clothing (avoiding rough wool and synthetics)",
+      "Running cool-mist humidifiers in dry or air-conditioned environments",
+      "Keeping fingernails trimmed short and identifying personal environmental/food triggers"
+    ],
+    "title": "Eczema (Atopic Dermatitis)",
+    "category": "Dermatological",
+    "icon": "dermatology",
+    "summary": "Chronic relapsing pruritic inflammatory skin disorder characterized by epidermal skin barrier breakdown and immune dysregulation.",
+    "aliases": [
+      "eczema atopic dermatitis",
+      "eczema"
+    ],
+    "medication": "Topical Corticosteroids (First-Line Flare Cure): Hydrocortisone % (for face and skin folds), Triamcinolone % or Betamethasone Valerate (for body) Topical Calcineurin Inhibitors (Steroid-Sparing): Tacrolimus -% ointment or Pimecrolimus cream Topical PDE- Inhibitor: Crisaborole % ointment Antihistamines: Cetirizine or sedating Hydroxyzine at bedtime to break the night-time itch-scratch cycle",
+    "warning": "Eczema Herpeticum: Rapid onset of painful, punched-out clustered blisters with fever (requires emergency IV Acyclovir)."
+  },
+  {
+    "id": "psoriasis",
+    "symptoms": [
+      "Well-demarcated erythematous plaques covered with thick, silvery-white micaceous scales",
+      "Extensor distribution: outer elbows, knees, scalp, lumbosacral region, umbilicus",
+      "Auspitz Sign: pinpoint bleeding spots upon scraping or removing silvery scales",
+      "Koebner Phenomenon: new psoriatic lesions developing at sites of skin trauma/cuts",
+      "Psoriatic Nail Changes: nail pitting, subungual hyperkeratosis, \"oil-drop\" discoloration, onycholysis",
+      "Associated Psoriatic Arthritis (joint pain and swelling in 30% of patients)"
+    ],
+    "prevention": [
+      "Protecting skin from cuts, scratches, sunburn, and friction (avoiding Koebner phenomenon)",
+      "Managing emotional stress and maintaining healthy body weight",
+      "Avoiding sudden discontinuation of systemic oral corticosteroids",
+      "Limiting alcohol intake and quitting smoking",
+      "Daily skin moisturization with salicylic acid or urea keratolytic creams"
+    ],
+    "title": "Psoriasis (Plaque Psoriasis)",
+    "category": "Dermatological",
+    "icon": "texture",
+    "summary": "Immune-mediated systemic inflammatory disease characterized by epidermal hyperproliferation and vascular ectasia.",
+    "aliases": [
+      "psoriasis plaque psoriasis",
+      "psoriasis"
+    ],
+    "medication": "Topical treatment, phototherapy, or systemic medicines may be considered based on extent and severity; avoid changing therapy without dermatologist advice.",
+    "warning": "Erythrodermic psoriasis (>90% body surface area inflamed and peeling) or generalized von Zumbusch pustular psoriasis."
+  },
+  {
+    "id": "melanoma",
+    "symptoms": [
+      "ABCDE CRITERIA FOR MELANOMA DETECTION:",
+      "A - Asymmetry: One half of the mole/lesion does not match the other half",
+      "B - Border Irregularity: Edges are irregular, ragged, notched, or blurred",
+      "C - Color Variegation: Non-uniform color; mixture of shades of tan, brown, black, red, white, or blue",
+      "D - Diameter: Larger than 6mm (approx. pencil eraser diameter), though can be smaller",
+      "E - Evolving: Significant change in size, shape, elevation, color, or new onset of bleeding, itching, or crusting",
+      "\"Ugly Duckling\" Sign: A pigmented lesion that looks visibly distinct from all other moles on the body"
+    ],
+    "prevention": [
+      "Daily broad-spectrum sunscreen application (SPF 30-50+ with UVA/UVB protection) 20 mins before sun exposure",
+      "Reapplying sunscreen every 2 hours and immediately after swimming or sweating",
+      "Seeking shade between 10:00 AM and 4:00 PM during peak ultraviolet index hours",
+      "Wearing sun-protective UPF 50+ clothing, wide-brimmed hats, and UV-blocking sunglasses",
+      "Absolute avoidance of indoor UV tanning beds and sunlamps",
+      "Performing monthly full-body self-skin examinations and annual dermatologist skin checks"
+    ],
+    "title": "Melanoma (Skin Cancer)",
+    "category": "Dermatological",
+    "icon": "lens_blur",
+    "summary": "Highly malignant cutaneous neoplasm arising from the malignant transformation of epidermal melanocytes.",
+    "aliases": [
+      "melanoma skin cancer",
+      "melanoma"
+    ],
+    "medication": "Suspicious lesions require prompt specialist assessment; treatment may include excision and other cancer therapies selected by stage.",
+    "warning": "Rapidly expanding, ulcerated, bleeding pigmented nodule or enlarged firm sentinel lymph nodes."
+  },
+  {
+    "id": "glaucoma",
+    "symptoms": [
+      "Primary Open-Angle Glaucoma (90% of cases): Insidious, entirely painless, and asymptomatic in early stages",
+      "Gradual, irreversible loss of peripheral vision (\"tunnel vision\")",
+      "Acute Angle-Closure Glaucoma (Ophthalmic Emergency):",
+      "- Sudden, excruciating severe ocular pain and hemicranial headache",
+      "- Halos / rainbows seen around lights and sudden blurry vision",
+      "- Marked eye redness (ciliary injection), steamy/cloudy cornea, fixed semi-dilated pupil",
+      "- Severe nausea, retching, and vomiting"
+    ],
+    "prevention": [
+      "Routine comprehensive ophthalmologic eye examinations with intraocular pressure (IOP) tonometry, gonioscopy, and optic nerve OCT imaging",
+      "Frequency: Every 1-2 years after age 40 (especially for diabetics, high myopes, and positive family history)",
+      "Avoiding prolonged head-down inverted yoga postures in high-risk glaucoma patients"
+    ],
+    "title": "Glaucoma",
+    "category": "Ophthalmic & ENT",
+    "icon": "visibility",
+    "summary": "Group of progressive optic neuropathies characterized by retinal ganglion cell loss and visual field defects, often associated with elevated intraocular pressure (IOP).",
+    "aliases": [
+      "glaucoma"
+    ],
+    "medication": "Pressure-Lowering Ophthalmic Drops (Lifelong Medical Management): Prostaglandin Analogues (First-Line): Latanoprost, Bimatoprost, Travoprost ( drop daily at bedtime) Beta-Blockers: Timolol Alpha- Agonists: Brimonidine",
+    "warning": "Acute severe red eye with cloudiness, pupil dilation, nausea, and vision drop (Acute Angle-Closure)."
+  },
+  {
+    "id": "cataracts",
+    "symptoms": [
+      "Gradual, painless clouding, blurring, or dimness of vision (\"looking through a frosted glass window\")",
+      "Increasing difficulty with night vision and night driving",
+      "Sensitivity to bright light and glare; seeing starbursts or \"halos\" around headlights and streetlamps",
+      "Faded or yellowish/brownish perception of bright colors",
+      "Frequent changes in eyeglasses or contact lens prescription",
+      "\"Second Sight\": Temporary unexpected improvement in near reading vision as nuclear cataract index increases"
+    ],
+    "prevention": [
+      "Wearing 100% UV-blocking polarized sunglasses and wide-brimmed hats outdoors",
+      "Complete cessation of tobacco smoking (smoking significantly accelerates lens protein oxidation)",
+      "Maintaining tight glycemic control in diabetic individuals",
+      "Consuming an antioxidant-rich diet containing lutein, zeaxanthin, Vitamin C, and Vitamin E",
+      "Avoiding prolonged unnecessary use of systemic or topical corticosteroid eye drops"
+    ],
+    "title": "Cataracts",
+    "category": "Ophthalmic & ENT",
+    "icon": "remove_red_eye",
+    "summary": "Progressive clouding or opacification of the normally crystalline natural lens of the eye impairing light transmission to the retina.",
+    "aliases": [
+      "cataracts"
+    ],
+    "medication": "Early-Stage Supportive: Updated corrective eyeglass prescriptions, anti-reflective lens coatings, bright task lighting DEFINITIVE CURATIVE SURGICAL TREATMENT: Phacoemulsification with Intraocular Lens (IOL) Implantation: Outpatient micro-incision surgery where the opaque lens is fragmented using ultrasonic energy, aspirated, and replaced with a permanent synthetic Intraocular Lens (Monofocal, Toric, or Multifocal IOL)",
+    "warning": "Hypermature cataract leading to lens-induced phacolytic glaucoma or severe visual disability."
+  },
+  {
+    "id": "vertigo",
+    "symptoms": [
+      "Sensation of spinning, tilting, or world rotating around oneself",
+      "Postural unsteadiness, loss of balance, and staggering gait",
+      "Severe nausea, retching, and autonomic vomiting",
+      "Nystagmus: Involuntary rhythmic jerking movements of the eyes",
+      "BPPV: Brief episodes (<1 min) triggered by changes in head position (rolling over in bed, looking up)",
+      "Meniere’s Disease Triad: Episodic rotational vertigo lasting hours + Low-frequency fluctuating hearing loss + Roaring tinnitus and ear fullness"
+    ],
+    "prevention": [
+      "Avoiding rapid, sudden head turns or extreme neck hyperextension",
+      "Meniere’s Disease: Strict dietary salt restriction (< 1.5 - 2 grams/day) to decrease endolymphatic fluid pressure",
+      "Eliminating caffeine, nicotine, and alcohol (inner ear vascular constrictors)",
+      "Adequate hydration and practicing home safety modifications to prevent falls"
+    ],
+    "title": "Vertigo (BPPV / Meniere’s Disease)",
+    "category": "Ophthalmic & ENT",
+    "icon": "sync_problem",
+    "summary": "Vestibular disorder causing false illusion of rotational motion or spinning due to peripheral inner ear or central vestibular pathology.",
+    "aliases": [
+      "vertigo bppv meniere s disease",
+      "vertigo"
+    ],
+    "medication": "BPPV Definitive Curative Cure: Canalith Repositioning Maneuvers (Epley Maneuver, Semont Maneuver) to return displaced otoliths to utricle Acute Symptomatic Vestibular Suppressants: Antihistamines: Meclizine, Dimenhydrinate Antiemetics: Prochlorperazine, Ondansetron",
+    "warning": "HINTS Exam indicates central stroke: Vertigo accompanied by diplopia, dysarthria, limb weakness, or ataxia."
+  },
+  {
+    "id": "scurvy",
+    "symptoms": [
+      "Spongy, swollen, bleeding gums (gingivitis) and loose, falling teeth",
+      "Perifollicular petechiae (pinpoint hemorrhages around hair follicles)",
+      "Corkscrew hairs: Fragile, abnormally coiled body hairs",
+      "Easy, extensive ecchymoses (bruising) from minimal trauma",
+      "Severe arthralgia (joint pain) and subperiosteal hematomas",
+      "Impaired wound healing (old healed wounds may break open and ulcerate)",
+      "Profound generalized weakness, fatigue, and emotional lability"
+    ],
+    "prevention": [
+      "Regular daily dietary intake of Vitamin C-rich fresh fruits and vegetables",
+      "Top Sources: Citrus fruits (oranges, lemons, sweet limes), Indian gooseberry (Amla), guavas, kiwis, strawberries, bell peppers, tomatoes, broccoli, cabbage",
+      "Avoiding overcooking vegetables (heat and prolonged boiling destroy Vitamin C)",
+      "Meeting daily recommended allowance (75mg/day for women, 90mg/day for men, +35mg for smokers)"
+    ],
+    "title": "Scurvy (Vitamin C Deficiency)",
+    "category": "Nutritional & Deficiency",
+    "icon": "nutrition",
+    "summary": "Severe nutritional deficiency caused by chronic lack of dietary ascorbic acid (Vitamin C) impairing collagen peptide synthesis.",
+    "aliases": [
+      "scurvy vitamin c deficiency",
+      "scurvy"
+    ],
+    "medication": "High-Dose Ascorbic Acid (Vitamin C) Supplementation (Rapidly Curative): Adults: - oral Ascorbic Acid daily in divided doses for, followed by daily maintenance Children: - daily in divided doses Clinical Response: Fatigue and active bleeding symptoms improve within; gum lesions and bone hematomas heal within",
+    "warning": "Massive internal subperiosteal bleeding, hemarthrosis, or high-output heart failure."
+  },
+  {
+    "id": "rickets",
+    "symptoms": [
+      "Delayed motor milestones, failure to thrive, and muscle hypotonia/weakness",
+      "Skeletal Deformities in Children:",
+      "- Genu Varum (bowed legs) or Genu Valgum (knock-knees) when weight-bearing begins",
+      "- Widening and thickening of wrists and ankles",
+      "- Rachitic Rosary: visible nodular swelling of costochondral junctions on chest wall",
+      "- Pigeon chest (pectus carinatum) and frontal bossing of the skull",
+      "Adult Osteomalacia: Dull, aching, widespread bone pain and proximal muscle weakness (difficulty rising from chair)"
+    ],
+    "prevention": [
+      "Safe sunlight exposure: 15-30 minutes of midday sunlight on face, arms, and hands at least 3-4 times weekly",
+      "Consuming Vitamin D fortified foods (fortified milk, cereals, juices) and fatty fish (salmon, mackerel), eggs, and dairy",
+      "Universal Vitamin D supplementation (400 IU daily) for exclusively breastfed infants starting in the first few days of life",
+      "Adequate dietary Calcium intake (dairy products, fortified plant milks, green leafy vegetables)"
+    ],
+    "title": "Rickets & Osteomalacia (Vitamin D & Calcium Deficiency)",
+    "category": "Nutritional & Deficiency",
+    "icon": "wb_sunny",
+    "summary": "Defective mineralization of growth plates in children (Rickets) and mature osteoid in adults (Osteomalacia) due to Vitamin D or Calcium deficiency.",
+    "aliases": [
+      "rickets osteomalacia vitamin d calcium deficiency",
+      "rickets"
+    ],
+    "medication": "Vitamin D and calcium replacement may be prescribed after blood tests identify the cause; dosing must be individualized.",
+    "warning": "Severe hypocalcemia causing carpopedal spasm, laryngospasm, tetany, or generalized seizures."
+  },
+  {
+    "id": "goiter",
+    "symptoms": [
+      "Visible or palpable painless swelling at the base of the anterior neck",
+      "Tightness or choking sensation in the throat, especially when wearing collars",
+      "Compressive symptoms in large goiters:",
+      "- Dyspnea (shortness of breath, especially when lying flat / recumbent)",
+      "- Dysphagia (difficulty swallowing solid foods)",
+      "- Hoarseness of voice (compression of recurrent laryngeal nerve)",
+      "- Stridor (high-pitched inspiratory sound from tracheal compression)",
+      "Pemberton’s Sign: Facial congestion and cyanosis when raising both arms above head",
+      "Associated signs of hypothyroidism (sluggishness, weight gain, fatigue)"
+    ],
+    "prevention": [
+      "Universal Salt Iodization (USI): Exclusive use and consumption of adequately iodized household table salt (> 15 ppm iodine at household level)",
+      "Consuming naturally iodine-rich foods: seafood, marine fish, seaweed, dairy products, eggs",
+      "Iodine supplementation (250 mcg daily) for pregnant and lactating women (National Iodine Deficiency Disorders Control Programme - NIDDCP)"
+    ],
+    "title": "Goiter (Iodine Deficiency Disorders - IDD)",
+    "category": "Nutritional & Deficiency",
+    "icon": "medical_services",
+    "summary": "Compensatory hypertrophy and hyperplasia of thyroid follicular cells producing visible enlargement of the thyroid gland due to iodine deficiency.",
+    "aliases": [
+      "goiter iodine deficiency disorders idd",
+      "goiter"
+    ],
+    "medication": "Treatment depends on thyroid function and cause and may include iodine correction, thyroid medicines, specialist monitoring, or surgery.",
+    "warning": "Acute airway compromise, severe inspiratory stridor, or tracheal deviation requiring emergency airway protection."
+  }
+]
